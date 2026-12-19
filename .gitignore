@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Arquivos temporários do Vim
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Arquivos do Windows
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Arquivos do macOS
+.DS_Store
